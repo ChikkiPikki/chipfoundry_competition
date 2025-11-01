@@ -1,0 +1,9 @@
+CARAVEL_ROOT: /home/free/Projects/edge_ai_soc/caravel
+MCW_ROOT: /home/free/Projects/edge_ai_soc/mgmt_core_wrapper
+PDK: sky130A
+PDK_ROOT: /home/free/Projects/edge_ai_soc/dependencies/pdks
+USER_PROJECT_ROOT: /home/free/Projects/edge_ai_soc
+caravan: false
+clk: 25
+emailto:
+- null
